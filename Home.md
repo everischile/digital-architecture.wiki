@@ -8,7 +8,7 @@
 * Create directories for data and logs: 
             mkdir c:\data\db
             mkdir c:\data\log
-* Go to Environment Variables' and set path for MongoDB, as C:\Program Files\MongoDB\Server\3.2\bi'.
+* Go to Environment Variables' and set path for MongoDB, as C:\Program Files\MongoDB\Server\3.2\bin'.
 
 **Start:**
 
